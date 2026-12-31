@@ -1,83 +1,63 @@
 # NEXORA AI — Development Roadmap
 
-## Overview
+## Current release: v0.1 local-first prototype
 
-This roadmap outlines the planned development of NEXORA AI, an AI-powered platform designed to combine intelligent assistance, creative tools, and digital automation.
+The first working prototype is committed. It provides a deterministic educational-content workflow that can be run locally without paid APIs or third-party Python packages.
 
-The project is currently in its early development stage. All milestones below represent planned work.
+### Implemented in the repository
 
----
+- [x] Python package and command-line interface.
+- [x] Educational topic-to-script/scene-outline starter.
+- [x] Scene-level animation visual-prompt starters.
+- [x] YouTube, Instagram and Shorts copy adaptation.
+- [x] Source-link presence audit for submitted claims (not independent fact verification).
+- [x] JSON production-brief export.
+- [x] Example multi-channel configuration.
+- [x] Lightweight Creator Studio dashboard preview.
+- [x] Unit tests and GitHub Actions test workflow.
+- [x] MVP setup and limitation documentation.
 
-## Phase 1 — Project Foundation
+### Not implemented yet
 
-- [x] Create public GitHub repository.
-- [x] Publish initial project vision.
-- [ ] Establish technical documentation.
-- [ ] Define software architecture.
-- [ ] Select development technologies.
+- [ ] Live LLM provider integration.
+- [ ] Live web research and robust source verification.
+- [ ] Image, voice and video generation provider integrations.
+- [ ] Full production web application and persistent database.
+- [ ] YouTube / Instagram OAuth integrations.
+- [ ] Scheduling, analytics and publishing automation.
+- [ ] Multi-agent orchestration and permission controls.
 
-## Phase 2 — Website and Platform
+## Next phases
 
-- [ ] Design the NEXORA AI interface.
-- [ ] Build the initial website.
-- [ ] Develop backend infrastructure.
-- [ ] Implement user authentication.
-- [ ] Create a central user dashboard.
+### Phase 2 — AI-assisted research and writing
+- Add provider-neutral LLM adapters with environment-based secrets.
+- Add source retrieval, citations and claim-to-source tracking.
+- Add long-form script structures, narration timing and revision tools.
 
-## Phase 3 — Central AI Assistant
+### Phase 3 — Animated video production
+- Add storyboard exports, character/style consistency settings and asset manifests.
+- Integrate optional image, voice and video providers.
+- Add render-job tracking, retries and downloadable outputs.
 
-- [ ] Develop the main AI assistant.
-- [ ] Integrate an AI model through an API.
-- [ ] Implement conversation management.
-- [ ] Add task understanding and processing.
-- [ ] Develop tool integration capabilities.
+### Phase 4 — Multi-channel creator workspace
+- Add channel profiles, content calendars and reusable brand settings.
+- Add a persistent database and authenticated dashboard.
+- Add human approval gates before external publishing.
 
-## Phase 4 — Creative AI Studio
+### Phase 5 — Social integrations and analytics
+- Integrate supported YouTube and Instagram APIs using official authorization flows.
+- Add scheduling, performance analytics and platform-specific validation.
+- Keep publishing opt-in, auditable and compliant with platform policies.
 
-- [ ] AI-assisted writing.
-- [ ] Image generation integrations.
-- [ ] Video production workflows.
-- [ ] Document and file generation.
-- [ ] Export and download functionality.
+### Phase 6 — Open-source ecosystem
+- Improve contributor documentation and examples.
+- Add integration tests and security reviews.
+- Welcome external contributors and publish stable releases.
 
-## Phase 5 — Intelligent AI Agents
+## Development principles
 
-- [ ] Develop specialized AI agents.
-- [ ] Create an agent orchestration system.
-- [ ] Implement task delegation.
-- [ ] Enable agents to use approved tools.
-- [ ] Develop multi-step workflow automation.
-
-## Phase 6 — Social Media Automation
-
-- [ ] Explore YouTube API integration.
-- [ ] Explore Instagram API integration.
-- [ ] Develop content scheduling tools.
-- [ ] Build channel management features.
-- [ ] Develop performance analytics.
-
-## Phase 7 — Open-Source Development
-
-- [ ] Identify components suitable for open-source release.
-- [ ] Publish contribution guidelines.
-- [ ] Select an appropriate open-source license.
-- [ ] Create developer documentation.
-- [ ] Welcome external contributors.
-
-## Phase 8 — Future Expansion
-
-- [ ] Expand AI model integrations.
-- [ ] Improve platform scalability.
-- [ ] Develop additional creative tools.
-- [ ] Expand developer APIs.
-- [ ] Improve user experience and accessibility.
-
----
-
-## Development Philosophy
-
-NEXORA AI will be developed through modular components, allowing individual capabilities to evolve independently.
-
-The long-term objective is to create an extensible ecosystem that developers and users can build upon.
-
-**Note:** Features and milestones may change as development progresses.
+- Keep the core modular and provider-neutral.
+- Never commit API keys, OAuth tokens or other secrets.
+- Distinguish generated drafts from verified facts.
+- Require human review for factual claims and public publishing.
+- Build and test useful components before claiming integrations are complete.
