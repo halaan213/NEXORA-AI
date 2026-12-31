@@ -1,0 +1,22 @@
+{
+  "channels": [
+    {
+      "id": "world-explained",
+      "name": "World Explained",
+      "platforms": ["youtube", "instagram"],
+      "language": "en",
+      "focus": ["history", "science", "geography", "technology"],
+      "format": "long-form animated educational videos",
+      "publishing": {"mode": "manual approval", "enabled": false}
+    },
+    {
+      "id": "stories-of-history",
+      "name": "Stories of History",
+      "platforms": ["youtube", "instagram"],
+      "language": "en",
+      "focus": ["historical events", "biographies", "civilizations"],
+      "format": "animated documentary storytelling",
+      "publishing": {"mode": "manual approval", "enabled": false}
+    }
+  ]
+}
